@@ -27,6 +27,17 @@ export const eventType = defineType({
         },
         validation: (Rule) => Rule.required().error('A slug is required'),
         hidden: ({document}) => !document?.name,
+        readOnly: ({value, currentUser}) => {
+          // Anyone can set the initial slug
+          if (!value) {
+            return false
+          }
+      
+          const isAdmin = currentUser?.roles.some((role) => role.name === 'administrator')
+      
+          // Only admins can change the slug
+          return !isAdmin
+        },
     }),
     defineField({
         name: 'eventType',

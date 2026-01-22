@@ -24,6 +24,9 @@ importers:
         specifier: 19.2.3
         version: 19.2.3(react@19.2.3)
     devDependencies:
+      '@sanity/client':
+        specifier: ^7.14.0
+        version: 7.14.0(debug@4.4.3)
       '@tailwindcss/postcss':
         specifier: ^4
         version: 4.1.18

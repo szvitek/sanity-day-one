@@ -46,6 +46,7 @@ export const eventType = defineType({
       deprecated: {
         reason: 'Use the "Event format" field instead.'
       },
+      hidden: true,
       readOnly: true,
       options: {
         list: ['in-person', 'virtual'],

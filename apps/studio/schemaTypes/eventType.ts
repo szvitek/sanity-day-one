@@ -43,6 +43,19 @@ export const eventType = defineType({
         name: 'eventType',
         type: 'string',
         group: 'details',
+        deprecated: {
+          reason: 'Use the "Event format" field instead.'
+        },
+        readOnly: true,
+        options: {
+            list: ['in-person', 'virtual'],
+            layout: 'radio',
+        },
+    }),
+    defineField({
+      name: 'format',
+      type: 'string',
+      group: 'details',
         options: {
             list: ['in-person', 'virtual'],
             layout: 'radio',

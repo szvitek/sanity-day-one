@@ -1,0 +1,30 @@
+{
+  "_createdAt": "2024-02-11T17:20:18Z",
+  "_id": "AUoLUkEDo6CVeRx5svBdLZ",
+  "_rev": "d6327fdc-9f6a-4ad4-9a79-a0eb4f910681",
+  "_system": {
+    "base": {
+      "id": "AUoLUkEDo6CVeRx5svBdLZ",
+      "rev": "0paBkEzN6rywMKkeNoqcug"
+    }
+  },
+  "_type": "event",
+  "_updatedAt": "2026-01-25T18:51:16Z",
+  "date": "2026-04-10T03:33:35.810Z",
+  "doorsOpen": 270,
+  "format": "in-person",
+  "headline": {
+    "_ref": "artist-kendrick-lamar",
+    "_type": "reference"
+  },
+  "name": "Kendrick Lamar at Ronnie Scott's Jazz Club",
+  "slug": {
+    "_type": "slug",
+    "current": "kendrick-lamar-at-ronnie-scotts-jazz-club"
+  },
+  "tickets": "https://tickets.com",
+  "venue": {
+    "_ref": "venue-lolympia",
+    "_type": "reference"
+  }
+}
